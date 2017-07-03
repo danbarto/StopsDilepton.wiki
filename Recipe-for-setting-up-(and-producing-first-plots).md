@@ -49,3 +49,26 @@ Add the branch containing some scripts for slimmed down processing/plotting
 git remote add danielSD git@github.com:danbarto/cmgtools-lite.git
 git checkout -b slimmedDown danielSD/slimmedDown
 ```
+
+# For combine, make a 7_4_7 WS following the recipe at [SWGuideHiggsAnalysisCombinedLimit](https://twiki.cern.ch/twiki/bin/viewauth/CMS/SWGuideHiggsAnalysisCombinedLimit)
+
+```
+export SCRAM_ARCH=slc6_amd64_gcc491
+cmsrel CMSSW_7_4_7
+cd CMSSW_7_4_7/src 
+cmsenv
+git clone https://github.com/cms-analysis/HiggsAnalysis-CombinedLimit.git HiggsAnalysis/CombinedLimit
+cd HiggsAnalysis/CombinedLimit
+
+cd $CMSSW_BASE/src/HiggsAnalysis/CombinedLimit
+git fetch origin
+git checkout v6.3.1
+scramv1 b clean; scramv1 b
+```
+# for impact studies
+Inside the combine release location do
+```
+git clone https://github.com/cms-analysis/CombineHarvester.git CombineHarvester
+cd CombineHarvester
+scram b -j 6
+```
