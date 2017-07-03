@@ -1,4 +1,4 @@
-# Stops-dilepton + CMG in 80X
+## Stops-dilepton + CMG in 80X
 
 Set up CMSSW
 ```
@@ -50,7 +50,7 @@ git remote add danielSD git@github.com:danbarto/cmgtools-lite.git
 git checkout -b slimmedDown danielSD/slimmedDown
 ```
 
-# For combine, make a 7_4_7 WS following the recipe at [SWGuideHiggsAnalysisCombinedLimit](https://twiki.cern.ch/twiki/bin/viewauth/CMS/SWGuideHiggsAnalysisCombinedLimit)
+## For combine, make a 7_4_7 WS following the recipe at [SWGuideHiggsAnalysisCombinedLimit](https://twiki.cern.ch/twiki/bin/viewauth/CMS/SWGuideHiggsAnalysisCombinedLimit)
 
 ```
 export SCRAM_ARCH=slc6_amd64_gcc491
@@ -66,7 +66,7 @@ git checkout v6.3.1
 scramv1 b clean; scramv1 b
 ```
 
-# for impact studies
+## for impact studies
 Inside the combine release location do
 ```
 git clone https://github.com/cms-analysis/CombineHarvester.git CombineHarvester
