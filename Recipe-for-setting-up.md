@@ -65,6 +65,7 @@ git fetch origin
 git checkout v6.3.1
 scramv1 b clean; scramv1 b
 ```
+
 # for impact studies
 Inside the combine release location do
 ```
