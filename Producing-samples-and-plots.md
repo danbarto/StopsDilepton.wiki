@@ -24,7 +24,7 @@ voms-proxy-init -voms cms -valid 100:00
 ./launchAll_slimmedDown.sh
 ```
 
-You can check the status either via the web-interface (sometimes slower) or using
+You can check the status either via the [http://dashb-cms-job.cern.ch/dashboard/templates/task-analysis/#user=default&refresh=0&table=Mains&p=1&records=25&activemenu=2&pattern=&task=&from=&till=&timerange=lastWeek](web-interface) (sometimes slower) or using
 ```
 crab status -d SAMPLE_DIR/SUBDIR
 ``` 
