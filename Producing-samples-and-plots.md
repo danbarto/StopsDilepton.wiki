@@ -46,6 +46,12 @@ You can check the queue of the batch system with
 ```
 squeue
 ```
+If you want to see how many jobs are running on batch at the moment, and also how many of your jobs are running or in the queue, you can add [this](https://gist.github.com/danbarto/7e48c34d3c7a26f06bee2270ae0944df) nice function to your `.profile`. Using
+```
+bjobs USERNAME
+bjobs hephy
+```
+you can see the statistics of your jobs and the statistics of the queue of the HEPHY batch system.
 
 To actually start post-processing, follow the commands below. This step should finish within approx. 1h.
 ```
