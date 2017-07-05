@@ -7,7 +7,7 @@ Produce a small sample locally
 ```
 cmsenv
 voms-proxy-init -voms cms -valid 100:00
-heppy Test stopsDilepton_cfg.py -f -N -o loadSamples
+heppy Test stopsDilepton_cfg.py -f -N 10 -o loadSamples
 ```
 
 This should produce some CMG output in a subdir called Test. You can check out the flat n-tuple with e.g.
