@@ -29,7 +29,7 @@ You can check the status either via the [web-interface](http://dashb-cms-job.cer
 crab status -d SAMPLE_DIR/SUBDIR
 ``` 
 
-When your jobs are finished you need to create an index of your samples that are stored on the T2. You can either edit the paths in the files to create your own index, or use the existing one.
+When your jobs are finished you need to create an index of your samples that are stored on the T2. You can either edit the paths in the file `heppy_dpm_samples.py` to create your own index (by executing the script), or use the existing one.
 ```
 cd $CMSSW_BASE/src/StopsDilepton/samples/python/
 python heppy_dpm_samples.py
