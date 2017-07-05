@@ -57,14 +57,12 @@ submitBatch.py --title "Data_PP" vienna/all_postProcessing_Data25ns_batch.txt
 Now you should be ready to make some plots.
 ```
 cd $CMSSW_BASE/src/StopsDilepton/plots/plotsDaniel/
-python slimmedPlots.py --plot_directory analysisPlots_SD
+python slimmedPlots.py --plot_directory analysisPlots_SD --selection onZ
 ```
-You should find the plots in a subdirectory of the `plot_directory` you specified in the user.py file.
 
-
-TO ADD
-
-You can now use the post-processing scripts to...
-
-You can make plots using...
-Use the option --selection to create different selections
+You should find the plots in a subdirectory called `analysisPlots_SD` of the `plot_directory` you specified in the user.py file. To quickly plot different selections you can use the `--selection` option of the plotting script, e.g.
+```
+python slimmedPlots.py --plot_directory analysisPlots_SD --selection relIso0.12-looseLeptonVeto-mll20-onZ-met80
+python slimmedPlots.py --plot_directory analysisPlots_SD --selection relIso0.12-looseLeptonVeto-mll20-onZ-met80-mt2ll100
+```
+You can have a look at the slimmedDown.py script, it shouldn't be too overloaded and is (hopefully) rather easy to digest. Please note that we are working in the `slimmedDown` branch of the repository, and we don't have all the samples available. The main branch `leptonSelectionUpdate_80X` contains sample files with all necessary (background, signal and data) samples.
