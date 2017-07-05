@@ -6,7 +6,7 @@ cd yourWorkspace/CMGTools/StopsDilepton/cfg/
 Produce a small sample locally
 ```
 cmsenv
-
+voms-proxy-init -voms cms -valid 100:00
 heppy Test stopsDilepton_cfg.py -f -N -o loadSamples
 ```
 
