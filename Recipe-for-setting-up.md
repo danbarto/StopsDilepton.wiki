@@ -46,7 +46,8 @@ cd $CMSSW_BASE/src && scram b -j 8
 
 Add the branch containing some scripts for slimmed down processing/plotting
 ```
-git remote add danielSD git@github.com:danbarto/cmgtools-lite.git
+git remote add danielSD git@github.com:danbarto/StopsDilepton.git
+git fetch danielSD
 git checkout -b slimmedDown danielSD/slimmedDown
 ```
 
