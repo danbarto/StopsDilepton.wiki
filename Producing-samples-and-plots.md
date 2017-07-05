@@ -66,3 +66,8 @@ python slimmedPlots.py --plot_directory analysisPlots_SD --selection relIso0.12-
 python slimmedPlots.py --plot_directory analysisPlots_SD --selection relIso0.12-looseLeptonVeto-mll20-onZ-met80-mt2ll100
 ```
 You can have a look at the slimmedDown.py script, it shouldn't be too overloaded and is (hopefully) rather easy to digest. Please note that we are working in the `slimmedDown` branch of the repository, and we don't have all the samples available. The main branch `leptonSelectionUpdate_80X` contains sample files with all necessary (background, signal and data) samples.
+
+You can use the batch system for plotting, e.g.
+```
+submitBatch.py --title plot "python slimmedPlots.py --plot_directory analysisPlots_SD --selection relIso0.12-looseLeptonVeto-mll20-onZ-met80"
+```
