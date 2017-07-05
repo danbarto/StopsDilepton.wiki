@@ -54,7 +54,7 @@ submitBatch.py --title "MC_PP" vienna/all_postProcessing_mAODv2_batch.txt
 submitBatch.py --title "Data_PP" vienna/all_postProcessing_Data25ns_batch.txt
 ```
 
-Now you should be ready to make some plots.
+Now you should be ready to make some plots. For now we will use the `slimmedPlots.py` script which is a simplified copy of `analysisPlots.py` in the same directory.
 ```
 cd $CMSSW_BASE/src/StopsDilepton/plots/plotsDaniel/
 python slimmedPlots.py --plot_directory analysisPlots_SD --selection onZ
