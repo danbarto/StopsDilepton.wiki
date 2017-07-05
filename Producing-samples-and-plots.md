@@ -36,6 +36,32 @@ python heppy_dpm_samples.py
 ```
 
 Now it is time to create an entry for your user and define the default paths for results, plotting and samples.
+For this purpose you can use the `newUser` block starting on line 64.
+```
+vi $CMSSW_BASE/src/StopsDilepton/tools/python/user.py
+```
+
+The CMG tuples now need to be post-processed. This can either be done interactively, or on the batch system.
+You can check the queue of the batch system with
+```
+squeue
+```
+
+To actually start post-processing, follow the commands below. This step should finish within approx. 1h.
+```
+cd $CMSSW_BASE/src/StopsDilepton/cmgPostProcessing/
+submitBatch.py --title "MC_PP" vienna/all_postProcessing_mAODv2_batch.txt
+submitBatch.py --title "Data_PP" vienna/all_postProcessing_Data25ns_batch.txt
+```
+
+Now you should be ready to make some plots.
+```
+cd $CMSSW_BASE/src/StopsDilepton/plots/plotsDaniel/
+python slimmedPlots.py --plot_directory analysisPlots_SD
+```
+You should find the plots in a subdirectory of the `plot_directory` you specified in the user.py file.
+
+
 TO ADD
 
 You can now use the post-processing scripts to...
